@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\marha\\source\\repos\\katas\\BowlingGame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3404DB-1257-41E7-ADF3-128C7B63F952}|BowlingGame\\BowlingGame.csproj|c:\\users\\marha\\source\\repos\\katas\\bowlinggame\\bowlinggame\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3404DB-1257-41E7-ADF3-128C7B63F952}|BowlingGame\\BowlingGame.csproj|solutionrelative:bowlinggame\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71AAF074-C52B-405B-B399-C4C043C7F9DB}|BowlingGame.Tests\\BowlingGame.Tests.csproj|c:\\users\\marha\\source\\repos\\katas\\bowlinggame\\bowlinggame.tests\\bowlinggametest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71AAF074-C52B-405B-B399-C4C043C7F9DB}|BowlingGame.Tests\\BowlingGame.Tests.csproj|solutionrelative:bowlinggame.tests\\bowlinggametest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BowlingGameTest.cs",
+              "DocumentMoniker": "C:\\Users\\marha\\source\\repos\\katas\\BowlingGame\\BowlingGame.Tests\\BowlingGameTest.cs",
+              "RelativeDocumentMoniker": "BowlingGame.Tests\\BowlingGameTest.cs",
+              "ToolTip": "C:\\Users\\marha\\source\\repos\\katas\\BowlingGame\\BowlingGame.Tests\\BowlingGameTest.cs",
+              "RelativeToolTip": "BowlingGame.Tests\\BowlingGameTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T00:31:55.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Users\\marha\\source\\repos\\katas\\BowlingGame\\BowlingGame\\Game.cs",
+              "RelativeDocumentMoniker": "BowlingGame\\Game.cs",
+              "ToolTip": "C:\\Users\\marha\\source\\repos\\katas\\BowlingGame\\BowlingGame\\Game.cs",
+              "RelativeToolTip": "BowlingGame\\Game.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T00:32:28.333Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
